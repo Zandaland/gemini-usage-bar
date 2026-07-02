@@ -15,6 +15,7 @@ const rules = [
     },
     condition: {
       urlFilter: "gemini.google.com/usage",
+      initiatorDomains: ["gemini.google.com"],
       resourceTypes: ["sub_frame"]
     }
   }
